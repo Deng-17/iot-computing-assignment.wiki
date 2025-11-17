@@ -11,11 +11,10 @@ This wiki serves as a comprehensive reference on Internet of Things (IoT) techno
 
 ### Core Concepts
 - **[[What is IoT?]]** - Definitions, history, and fundamental concepts
-- **[[How IoT Works]]** - Technical architecture and system design
 - **[[IoT Applications]]** - Real-world use cases across industries
 
-### Technical Deep Dive
-- **[[Technical Details]]** - Sensors, networking, cloud computing, and data analytics
+### Technical Dive
+- **[[How IoT Works]]** - Technical architecture and system design
 - **[[Challenges and Considerations]]** - Security, privacy, ethics, and environmental impact
 
 ### Engineering Focus
