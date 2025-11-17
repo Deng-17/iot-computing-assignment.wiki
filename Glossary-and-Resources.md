@@ -555,4 +555,829 @@ Wireless communication protocol designed for home automation, operating in sub-G
 - [[What is IoT?]] - Definitions, history, fundamentals
 - [[How IoT Works]] - Technical architecture and components
 
-**Applications
+**Applications:**
+- [[IoT Applications]] - Real-world use cases across industries
+- [[IoT in Engineering]] - Biomedical and Mechatronics applications
+
+**Technical Deep Dive:**
+- [[Technical Details]] - Sensors, networking, computing, analytics
+
+**Critical Considerations:**
+- [[Challenges and Considerations]] - Security, privacy, ethics, environment
+
+---
+
+## Project-Specific Resources
+
+### Our Research Materials
+
+**Primary Sources:**
+- Survey data (23 responses)
+- Interview notes with healthcare professionals
+- Industry case study analysis
+- Academic literature review (15+ sources)
+
+**Project Deliverables:**
+- Research Report: [Link to PDF]
+- Interactive Website: [https://deng-17.github.io/iot-computing-assignment/]
+- Database: SQLite with survey data
+- Blog Posts: [Medium blog link]
+- Presentation: [Slides link]
+- Video: [Video link]
+- Poster: [Poster PDF link]
+
+**GitHub Repository:**
+- Source Code: [https://github.com/Deng-17/iot-computing-assignment]
+- Database Schema: `/database/schema.sql`
+- Data Export Scripts: `/database/export-to-json.py`
+- Website Files: `/website/`
+- Documentation: `/docs/`
+
+### Tools We Used
+
+**Development:**
+- SQLite - Database management
+- Python - Data processing and export
+- HTML/CSS/JavaScript - Website development
+- Chart.js - Data visualization
+- GitHub - Version control and hosting
+
+**Collaboration:**
+- Slack - Team communication
+- Google Workspace - Document collaboration
+- Zoom/Google Meet - Virtual meetings
+- Otter.ai - Meeting transcription
+
+**Research:**
+- Google Scholar - Academic literature
+- Zotero - Reference management
+- Google Forms - Survey distribution
+- Excel/Google Sheets - Data analysis
+
+**Design:**
+- Canva - Poster design
+- Medium - Blog platform
+- GitHub Wiki - Documentation
+- Draw.io/dbdiagram.io - ERD creation
+
+**LLMs Used:**
+- ChatGPT (OpenAI)
+- Claude (Anthropic)
+- For: Concept clarification, prompt engineering experiments, research assistance
+
+---
+
+## Recommended Learning Paths
+
+### Path 1: Biomedical IoT Specialist
+
+**Year 1-2:**
+- Electronics fundamentals
+- Programming (C, Python)
+- Human anatomy & physiology
+- Medical instrumentation basics
+- Signals and systems
+
+**Year 3:**
+- Biosensors and transducers
+- Digital signal processing
+- Microcontroller programming
+- Medical device regulations
+- Wireless communication
+
+**Year 4:**
+- Medical IoT platforms
+- Machine learning for healthcare
+- Clinical validation methods
+- Capstone project: IoT medical device
+
+**Self-Study:**
+- FDA guidance documents
+- Clinical trial design
+- Healthcare privacy regulations (HIPAA, GDPR)
+- Telemedicine platforms
+
+**Projects:**
+- Wearable vital signs monitor
+- Remote patient monitoring system
+- Smart pill reminder
+- Fall detection device
+- ECG monitor with cloud connectivity
+
+### Path 2: Industrial IoT Engineer (Mechatronics)
+
+**Year 1-2:**
+- Mechanics and dynamics
+- Electrical circuits
+- Programming fundamentals
+- CAD and technical drawing
+- Control systems basics
+
+**Year 3:**
+- Embedded systems
+- PLC programming
+- Industrial networking
+- Robotics
+- Sensor integration
+
+**Year 4:**
+- Industrial IoT platforms
+- Predictive maintenance
+- Digital twins
+- Industry 4.0 concepts
+- Capstone: Smart manufacturing system
+
+**Self-Study:**
+- Industrial protocols (Modbus, OPC-UA)
+- SCADA systems
+- Edge computing
+- Machine vision
+
+**Projects:**
+- Predictive maintenance system
+- Automated quality control
+- Robotic arm with IoT monitoring
+- Smart energy monitor
+- AGV (Automated Guided Vehicle)
+
+### Path 3: IoT Solutions Architect
+
+**Foundation:**
+- Computer science fundamentals
+- Networking basics
+- Database design
+- Web development
+- Cloud platforms
+
+**Intermediate:**
+- IoT protocols (MQTT, CoAP)
+- Security and encryption
+- Data analytics
+- Edge computing
+- System integration
+
+**Advanced:**
+- Enterprise architecture
+- Scalability design
+- Cost optimization
+- DevOps for IoT
+- AI/ML integration
+
+**Business Skills:**
+- Project management
+- Requirements gathering
+- Technical documentation
+- Stakeholder communication
+- ROI analysis
+
+**Projects:**
+- End-to-end IoT solution
+- Multi-device dashboard
+- Secure device management system
+- Data pipeline implementation
+- Cloud-to-edge architecture
+
+### Path 4: IoT Entrepreneur
+
+**Technical Skills:**
+- Rapid prototyping
+- Product design
+- User experience
+- Full-stack development
+- Hardware/software integration
+
+**Business Skills:**
+- Market research
+- Business model design
+- Pitch development
+- Financial planning
+- Intellectual property basics
+
+**Execution:**
+- MVP (Minimum Viable Product) development
+- User testing and feedback
+- Iteration and improvement
+- Funding strategies (bootstrapping, grants, investors)
+- Go-to-market strategy
+
+**Uganda Context:**
+- Local problem identification
+- Affordability considerations
+- Infrastructure constraints
+- Partnership opportunities
+- Regulatory navigation
+
+---
+
+## Community and Networking
+
+### Online Communities
+
+**Forums and Discussion:**
+- Arduino Forum: https://forum.arduino.cc
+- ESP32 Forum: https://www.esp32.com
+- Stack Overflow (IoT tag): https://stackoverflow.com/questions/tagged/iot
+- Reddit r/IOT: https://www.reddit.com/r/IOT
+- Reddit r/embedded: https://www.reddit.com/r/embedded
+
+**Social Media Groups:**
+- LinkedIn IoT Groups
+- Facebook IoT Developer Groups
+- Twitter #IoT hashtag
+- Discord IoT communities
+
+**Maker Communities:**
+- Hackster.io community
+- Instructables community
+- Adafruit forums
+- SparkFun forums
+
+### Professional Organizations
+
+**International:**
+- IEEE (Institute of Electrical and Electronics Engineers)
+- ACM (Association for Computing Machinery)
+- BMES (Biomedical Engineering Society)
+- ISA (International Society of Automation)
+
+**Regional:**
+- IEEE Uganda Section
+- Uganda Engineering Society
+- East African IoT groups
+
+**Student Chapters:**
+- IEEE Student Branch at Kyambogo University
+- Biomedical Engineering Society student chapter
+- Robotics clubs
+
+### Events and Conferences
+
+**Major International Conferences:**
+- IEEE World Forum on Internet of Things
+- IoT Solutions World Congress
+- IoT Tech Expo
+- Mobile World Congress (IoT focus)
+- CES (Consumer Electronics Show)
+
+**Healthcare-Specific:**
+- HIMSS (Healthcare Information and Management Systems Society)
+- Connected Health Conference
+- IEEE EMBC (Engineering in Medicine and Biology Conference)
+
+**Regional Events:**
+- Africa IoT & AI Challenge
+- Transform Africa Summit
+- Innovation Africa Summit
+- Local hackathons and maker faires
+
+**Competitions:**
+- Uganda Innovation Challenge
+- Microsoft Imagine Cup
+- Hack4Health
+- Smart Cities Hackathon
+- IEEE student competitions
+
+---
+
+## Career Resources
+
+### Job Boards
+
+**General Tech:**
+- LinkedIn Jobs
+- Indeed
+- Glassdoor
+- AngelList (startups)
+
+**IoT-Specific:**
+- IoT Job Board
+- IEEE Job Site
+- Engineering.com careers
+- Dice (tech jobs)
+
+**Uganda/East Africa:**
+- BrighterMonday
+- Fuzu
+- Brighter Monday Uganda
+- LinkedIn East Africa region
+
+### Companies Hiring IoT Engineers
+
+**Global (with potential remote work):**
+- Amazon (AWS IoT)
+- Microsoft (Azure IoT)
+- Google (Cloud IoT)
+- IBM (Watson IoT)
+- Cisco
+- Siemens
+- GE Digital
+- Bosch
+
+**Medical Devices:**
+- Medtronic
+- Philips Healthcare
+- GE Healthcare
+- Abbott
+- Boston Scientific
+
+**Regional/Local:**
+- Emerging Uganda tech startups
+- Telecommunications companies (MTN, Airtel)
+- Healthcare providers adopting IoT
+- Manufacturing companies modernizing
+- AgTech startups
+
+### Skills Employers Seek
+
+**Technical (Must-Have):**
+- Embedded programming (C/C++)
+- Microcontroller experience (Arduino, ESP32, STM32)
+- Communication protocols (MQTT, HTTP, BLE)
+- Basic electronics and circuit design
+- Version control (Git)
+
+**Technical (Nice-to-Have):**
+- Cloud platforms (AWS IoT, Azure IoT)
+- Data analytics (Python, SQL)
+- Machine learning basics
+- PCB design
+- Linux/RTOS experience
+- Security best practices
+
+**Soft Skills:**
+- Problem-solving
+- Communication (technical writing, presentations)
+- Teamwork and collaboration
+- Project management
+- Continuous learning mindset
+- Attention to detail
+
+### Portfolio Building
+
+**What to Include:**
+- 3-5 completed IoT projects
+- GitHub repository with clean code
+- Detailed project documentation
+- Photos/videos of working prototypes
+- Technical blog posts
+- Certifications (if any)
+
+**Project Showcase Tips:**
+- Clear problem statement
+- Solution approach explained
+- Technical challenges and solutions
+- Results and learnings
+- Professional presentation (not just code dumps)
+
+**GitHub Profile Optimization:**
+- Complete bio and contact info
+- Pinned repositories (best projects)
+- README files for all projects
+- Regular contributions (shows consistency)
+- Contributions to open-source projects
+
+---
+
+## Continuing Education
+
+### Online Courses (Free/Affordable)
+
+**Coursera Specializations:**
+- "Introduction to the Internet of Things and Embedded Systems" (UC Irvine)
+- "IoT Specialization" (multiple universities)
+- "Building Internet of Things with Arduino" (Moscow Institute)
+
+**edX Courses:**
+- "Introduction to IoT" (Curtin University)
+- "Professional Certificate in IoT" (IIT Bombay)
+- "Embedded Systems" (UT Austin)
+
+**Udemy (Often on Sale):**
+- "Complete Guide to Build IoT Things from Scratch"
+- "ESP32 Development"
+- "Arduino Programming"
+- Frequently updated with new content
+
+**YouTube Channels:**
+- Andreas Spiess (Sensors and Practical IoT)
+- GreatScott! (Electronics)
+- Paul McWhorter (Arduino tutorials)
+- Electronoobs (Projects and theory)
+- ExplainingComputers
+- DroneBot Workshop
+
+**Free Platforms:**
+- Khan Academy (programming, electronics basics)
+- MIT OpenCourseWare (relevant engineering courses)
+- Microsoft Learn (Azure IoT, free)
+- AWS Training (IoT courses, free tier)
+
+### Certifications
+
+**Industry Certifications:**
+- AWS Certified IoT - Specialty
+- Microsoft Certified: Azure IoT Developer Specialty
+- Google Cloud Professional IoT Architect
+- Cisco DevNet Certifications (IoT focus)
+
+**General:**
+- CompTIA A+ (fundamentals)
+- Linux+ (for embedded Linux)
+- Certified Ethical Hacker (security)
+
+**Project Management:**
+- Certified Associate in Project Management (CAPM)
+- Agile/Scrum certifications
+
+**Note:** Certifications are helpful but practical skills and portfolio matter more for most IoT positions.
+
+### Advanced Degrees
+
+**Master's Programs:**
+- MSc in IoT
+- MSc in Embedded Systems
+- MSc in Biomedical Engineering (with IoT focus)
+- MSc in Mechatronics
+- MBA with tech focus (for entrepreneurship)
+
+**Research (PhD):**
+- Medical IoT applications
+- Edge AI and computing
+- IoT security
+- Sensor technology
+- Energy harvesting
+
+**Online Options:**
+- Georgia Tech OMSCS (computer science, affordable)
+- University of Illinois iMBA
+- Various UK/European programs
+
+---
+
+## Staying Current
+
+### News and Updates
+
+**Websites:**
+- IoT For All (daily news)
+- IoT Agenda (TechTarget)
+- Embedded.com
+- EE Times IoT section
+- TechCrunch (IoT category)
+
+**Newsletters:**
+- IoT Weekly
+- IoT For All newsletter
+- The Download (MIT Technology Review)
+- IEEE Spectrum Tech Alert
+
+**Podcasts:**
+- IoT For All Podcast
+- The IoT Podcast
+- Embedded.fm
+- The Amp Hour Electronics Podcast
+
+**Social Media:**
+- Twitter: Follow #IoT, key influencers
+- LinkedIn: IoT groups and thought leaders
+- Reddit: r/IoT, r/embedded, r/arduino
+
+### Blogs Worth Following
+
+**Technical:**
+- Hackster.io blog
+- Adafruit blog
+- SparkFun tutorials
+- Element14 community
+
+**Industry Insights:**
+- IoT Analytics
+- McKinsey Insights (IoT category)
+- Gartner Research (if accessible)
+- Forrester Research
+
+**Maker/DIY:**
+- Instructables
+- Hackaday
+- Make: Magazine
+
+---
+
+## Research Opportunities
+
+### Academic Research
+
+**Topics in Biomedical IoT:**
+- Low-power wearable sensors
+- Privacy-preserving health data
+- Remote diagnosis algorithms
+- Medical device interoperability
+- Telemedicine platforms for developing countries
+
+**Topics in Industrial IoT:**
+- Predictive maintenance algorithms
+- Edge AI for industrial control
+- Digital twin accuracy
+- Energy-efficient sensor networks
+- Human-robot collaboration safety
+
+**Uganda-Specific Research:**
+- Solar-powered IoT for off-grid areas
+- Low-cost agricultural sensors
+- Healthcare IoT for rural clinics
+- Smart water management
+- IoT education in developing countries
+
+### Funding Opportunities
+
+**Local:**
+- UNCST (Uganda National Council for Science and Technology) grants
+- University research grants
+- Innovation challenges and competitions
+
+**International:**
+- IEEE grants and scholarships
+- Google Research awards
+- Microsoft Research grants
+- Various foundation grants
+
+**Industry Partnerships:**
+- Collaborate with local companies
+- Pilot projects with hospitals/farms
+- Telecom company partnerships
+
+---
+
+## Ethical Guidelines
+
+### Design Principles
+
+1. **Privacy by Design**
+   - Collect only necessary data
+   - Anonymous by default
+   - User control over data
+   - Transparent practices
+
+2. **Security First**
+   - Encryption mandatory
+   - Regular updates
+   - Secure defaults
+   - Vulnerability disclosure
+
+3. **Accessibility**
+   - Design for all users
+   - Consider disabilities
+   - Affordable options
+   - Simple interfaces
+
+4. **Sustainability**
+   - Energy-efficient design
+   - Repairable products
+   - Recyclable materials
+   - Long product life
+
+5. **Beneficence**
+   - User benefit primary goal
+   - Do no harm
+   - Consider unintended consequences
+   - Regular impact assessment
+
+### Responsible Innovation
+
+**Questions to Ask:**
+- Who benefits from this technology?
+- Who might be harmed?
+- Is consent truly informed?
+- How is data protected?
+- What happens when it fails?
+- Is it accessible to those who need it?
+- What's the environmental impact?
+- Can it be misused? How do we prevent that?
+
+**Red Flags:**
+- Surveillance without clear benefit
+- Data collection without justification
+- Vulnerable populations targeted
+- No security measures
+- Proprietary lock-in
+- Planned obsolescence
+- Deceptive marketing
+
+---
+
+## Troubleshooting Resources
+
+### Common Issues and Solutions
+
+**Hardware:**
+- **Device won't connect:**
+  - Check power supply
+  - Verify WiFi credentials
+  - Confirm network compatibility (2.4GHz for most IoT)
+  - Check antenna connection
+
+- **Sensor readings incorrect:**
+  - Calibration needed
+  - Wiring issues (check connections)
+  - Power supply noise
+  - Incorrect code/library
+
+- **Short battery life:**
+  - Reduce transmission frequency
+  - Use sleep modes
+  - Optimize code efficiency
+  - Check for battery drain bugs
+
+**Software:**
+- **Code won't compile:**
+  - Check library versions
+  - Verify board selection
+  - Update IDE/platform
+  - Read error messages carefully
+
+- **Data not reaching cloud:**
+  - Confirm internet connection
+  - Check API credentials
+  - Verify firewall settings
+  - Test with simple ping/request
+
+- **Dashboard not updating:**
+  - Check data format
+  - Verify API calls
+  - Browser console for errors
+  - Confirm database writes
+
+### Where to Get Help
+
+**Immediate Help:**
+- Stack Overflow
+- Arduino/ESP32 forums
+- Discord/Slack communities
+- Reddit technical subreddits
+
+**Debugging Tools:**
+- Serial monitor (Arduino IDE)
+- Logic analyzer (for protocol debugging)
+- Multimeter (hardware issues)
+- Wireshark (network analysis)
+
+**Documentation:**
+- Official component datasheets
+- Library documentation
+- GitHub issues (for libraries)
+- Product user manuals
+
+---
+
+## Final Notes
+
+### Acknowledgments
+
+This glossary and resource compilation was created as part of our TEMB 1105: Computing I research project at Kyambogo University. It represents:
+- Months of research and learning
+- Collective knowledge from our team
+- Insights from experts we consulted
+- Resources we found valuable
+
+**We hope it serves future IoT learners in Uganda and beyond.**
+
+### Contributing
+
+**Found an error or outdated link?**
+- Open an issue on our GitHub repository
+- Submit a pull request with corrections
+- Contact us via [project email]
+
+**Have a resource to add?**
+- Suggest additions via GitHub
+- Ensure resources are accessible and high-quality
+- Include brief description of why it's valuable
+
+### License
+
+This wiki content is shared under Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+**You are free to:**
+- Share — copy and redistribute
+- Adapt — remix, transform, build upon
+
+**Under the following terms:**
+- Attribution — give appropriate credit
+- No additional restrictions
+
+### Updates
+
+**Version:** 1.0  
+**Last Updated:** November 2025  
+**Next Review:** Recommended June 2026
+
+**Major Updates Needed:**
+- New IoT standards adoption
+- Updated tool versions
+- Emerging technologies
+- New Uganda-specific resources
+- Career landscape changes
+
+---
+
+## Contact Information
+
+### Project Team
+
+**Group 2 Day - Kyambogo University**
+
+**Deng Yak Deng Ater** (Database & Web Development)  
+- GitHub: [@Deng-17](https://github.com/Deng-17)
+- Email: dengater17@gmail.com
+
+**[Member 2]** (Report Coordinator)  
+- Email: [email2@example.com]
+
+**[Member 3]** (Research & Data Analysis)  
+- Email: [email3@example.com]
+
+**[Member 4]** (Media & Presentation)  
+- Email: [email4@example.com]
+
+**[Member 5]** (Quality Assurance)  
+- Email: [email5@example.com]
+
+### Project Links
+
+- **Main Website:** [https://deng-17.github.io/iot-computing-assignment/]
+- **GitHub Repository:** [https://github.com/Deng-17/iot-computing-assignment]
+- **Blog:** [Medium blog link]
+- **Survey Dashboard:** [Website data visualization link]
+
+### Course Information
+
+**Institution:** Kyambogo University  
+**Department:** Biomedical and Mechatronics Engineering  
+**Course:** TEMB 1105: Computing I  
+**Academic Year:** 2025  
+**Submission Date:** November 17, 2025
+
+---
+
+## Quick Reference Card
+
+### Essential Links (Bookmark These!)
+
+**Learning:**
+- Arduino Getting Started: https://www.arduino.cc/en/Guide
+- ESP32 Tutorials: https://randomnerdtutorials.com/esp32
+- MQTT Basics: https://mqtt.org/getting-started
+
+**Tools:**
+- Arduino IDE Download: https://www.arduino.cc/en/software
+- Fritzing: https://fritzing.org
+- GitHub Desktop: https://desktop.github.com
+
+**Community:**
+- Arduino Forum: https://forum.arduino.cc
+- Stack Overflow [IoT]: https://stackoverflow.com/questions/tagged/iot
+- Hackster Projects: https://www.hackster.io
+
+**Shopping (Components):**
+- AliExpress (cheap, slow shipping)
+- Amazon (faster, more expensive)
+- Local electronics shops in Kampala
+
+### Emergency Troubleshooting Steps
+
+1. **Read the error message carefully**
+2. **Search exact error text on Google**
+3. **Check Stack Overflow**
+4. **Verify all connections**
+5. **Try simplest possible code**
+6. **Check power supply**
+7. **Ask in forums with details**
+
+### Project Checklist
+
+- [ ] Problem clearly defined
+- [ ] Hardware list complete
+- [ ] Software/libraries identified
+- [ ] Power requirements calculated
+- [ ] Security considered
+- [ ] User testing planned
+- [ ] Documentation started
+- [ ] Budget estimated
+
+---
+
+**Thank you for using our wiki! We hope it accelerates your IoT learning journey.**
+
+**Happy building! 🚀**
+
+---
+
+*This wiki is a living document created by students for students. While we've made every effort to ensure accuracy, always verify critical information with authoritative sources and current standards.*
+
+*"The best way to learn is to build." - Every IoT engineer ever*
+
+---
+
+**End of Glossary and Resources**
+
+[[Back to Home|Home]]
