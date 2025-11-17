@@ -18,7 +18,7 @@ This wiki serves as a comprehensive reference on Internet of Things (IoT) techno
 - **[[Challenges and Considerations]]** - Security, privacy, ethics, and environmental impact
 
 ### Engineering Focus
-- **[[IoT in Engineering]]** - Applications in biomedical and mechatronics fields
+- **[[Relevance to Engineering]]** - Applications in biomedical and mechatronics fields
 
 ### Reference Materials
 - **[[Glossary and Resources]]** - Technical terms, references, and further reading
